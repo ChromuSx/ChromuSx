@@ -86,7 +86,7 @@
   <summary><strong>Latest public GitHub activity</strong></summary>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Jellyfin rclone Prefetch v0.1.0-beta.2](https://github.com/ChromuSx/jellyfin-rclone-prefetch/releases/tag/v0.1.0-beta.2) in [ChromuSx/jellyfin-rclone-prefetch](https://github.com/ChromuSx/jellyfin-rclone-prefetch)
+1. 🚀 Published release [Samsung Remote 1.0.0 · Windows x64](https://github.com/ChromuSx/SamsungRemote/releases/tag/v1.0.0) in [ChromuSx/SamsungRemote](https://github.com/ChromuSx/SamsungRemote)
 <!--END_SECTION:activity-->
 
 </details>
